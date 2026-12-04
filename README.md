@@ -6,7 +6,7 @@ Giúp người học nối kiến thức về mạch điện và logic số vớ
 
 ## Vì sao có bộ tài liệu này
 
-Repo xuất phát từ nhu cầu tự học của mình. Khi làm một bài thực hành, mình thường cần tra cả kiến thức nền, datasheet của chip và hướng dẫn công cụ. Mình gom các nguồn đó theo chủ đề, chọn tài liệu phù hợp từ kho Minh Ú và bổ sung tài liệu kỹ thuật từ hãng. Mỗi mục dẫn về nguồn gốc để dễ tìm bản đầy đủ.
+Mình mới bắt đầu học phần cứng nhúng và SoPC, nên lập repo này để gom những tài liệu mình định đọc vào một chỗ. Mình chọn một số tài liệu từ kho Minh Ú và thêm datasheet, hướng dẫn của hãng cho những phần mình muốn thực hành.
 
 ## Ai có thể tiếp cận
 
@@ -19,6 +19,12 @@ Xem hình bo, bảng chân, bài mẫu và cách nạp JTAG. Đối chiếu PCB 
 ## Tài liệu chọn từ repo Minh Ú
 
 17 tài liệu tham khảo được dẫn về từng tệp trong kho do Phùng Quang Minh (Minh Ú) tổng hợp. [Kho tài liệu gốc của Minh Ú](https://github.com/Quang-Minh-Phung/DienTu_TKVM_Documents)
+
+### Cảm ơn và ủng hộ Minh Ú
+
+Cảm ơn anh Minh Ú (Phùng Quang Minh) đã dành thời gian biên soạn, tổng hợp và chia sẻ tài liệu. Kho của anh giúp mình có chỗ để bắt đầu tìm hiểu.
+
+Nếu thấy tài liệu hữu ích, bạn có thể bấm **Star** trên GitHub để ủng hộ anh. [Repo gốc của Minh Ú](https://github.com/Quang-Minh-Phung/DienTu_TKVM_Documents)
 
 ### Analog và ADC
 
