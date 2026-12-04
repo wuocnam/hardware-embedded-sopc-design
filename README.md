@@ -1,6 +1,16 @@
 # Hardware Embedded and SoPC Design
 
-Danh mục tài liệu tự học thiết kế phần cứng nhúng, FPGA và SoPC.
+## Mục tiêu
+
+Giúp người học nối kiến thức về mạch điện và logic số với việc thiết kế phần cứng nhúng và tích hợp hệ thống trên FPGA (SoPC). Tài liệu bao quát từ analog, nguồn và clock đến vi điều khiển, firmware, RTL và kiểm tra timing.
+
+## Vì sao có bộ tài liệu này
+
+Repo xuất phát từ nhu cầu tự học của mình. Khi làm một bài thực hành, mình thường cần tra cả kiến thức nền, datasheet của chip và hướng dẫn công cụ. Mình gom các nguồn đó theo chủ đề, chọn tài liệu phù hợp từ kho Minh Ú và bổ sung tài liệu kỹ thuật từ hãng. Mỗi mục dẫn về nguồn gốc để dễ tìm bản đầy đủ.
+
+## Ai có thể tiếp cận
+
+Repo công khai. Ai cũng có thể đọc README và mở các liên kết từ đây mà không cần đăng nhập GitHub. Danh mục dành cho sinh viên điện tử, người tự học phần cứng nhúng và người mới làm quen với FPGA hoặc SoPC.
 
 ## Bắt đầu với bo EP4CE6E22C8N Type-C
 
