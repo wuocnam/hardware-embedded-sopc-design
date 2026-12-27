@@ -1,0 +1,14 @@
+db/
+incremental_db/
+output_files/
+work/
+*.wlf
+transcript
+*.qws
+*.qdf
+*.rpt
+*.summary
+*.sof
+*.pof
+*.dat
+*.lic
