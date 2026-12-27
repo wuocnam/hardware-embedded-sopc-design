@@ -1,5 +1,22 @@
 # Hardware Embedded and SoPC Design
 
+## Thực hành FPGA/SoPC — EP4CE15F17C8N
+
+**[Bắt đầu với bộ 10 bài thực hành FPGA/SoPC](FPGA-SoPC/README.md)** dành cho board Cyclone IV E DB4CE15, dùng Quartus Prime Lite 25.1std và Questa Starter FPGA Edition 2025.2.
+
+- [Board, nguồn và kết nối](FPGA-SoPC/board/EP4CE15F17C8N/README.md) · [Pinout đã đối chiếu sơ đồ gốc và TCL](FPGA-SoPC/board/EP4CE15F17C8N/PINOUT.md)
+- [Cài đặt Quartus](FPGA-SoPC/docs/Quartus-Setup.md) · [Questa](FPGA-SoPC/docs/Questa-Setup.md) · [Nạp JTAG](FPGA-SoPC/docs/JTAG-Programming.md)
+- [Lab 01 — LED Blinker](FPGA-SoPC/labs/01_LED_Blink/) · [Toàn bộ bài thực hành](FPGA-SoPC/labs/) · [Platform Designer](FPGA-SoPC/docs/Platform-Designer.md) · [Tài liệu gốc và công cụ cũ](FPGA-SoPC/docs/References.md)
+
+| Phạm vi | Nội dung | Trạng thái |
+|---|---|---|
+| Lab 01–05 | LED blink, clock divider, counter, PWM, FSM | Có project Quartus; 5/5 biên dịch thành công, timing đạt |
+| Lab 06–10 | UART, SPI, I²C, SDRAM (minh họa trình tự lệnh), Avalon-MM | RTL và testbench; chưa xác nhận chân ngoại vi hoặc tích hợp phần cứng |
+| Mô phỏng | Questa | 10/10 testbench PASS |
+
+Clock R9 (50 MHz), RESET M1 (active low), LED0–3 J1/J2/K1/K2 (active high theo sơ đồ gốc); các bài LED dùng 3.3-V LVTTL. Chưa kiểm thử trên board vật lý, vì vậy vẫn cần đối chiếu phiên bản PCB, nguồn và kết nối trước khi nạp. Không đưa license, bộ cài cũ hoặc sản phẩm biên dịch lên repo.
+
+
 ## Mục tiêu
 
 Giúp người học nối kiến thức về mạch điện và logic số với việc thiết kế phần cứng nhúng và tích hợp hệ thống trên FPGA (SoPC). Tài liệu bao quát từ analog, nguồn và clock đến vi điều khiển, firmware, RTL và kiểm tra timing.
